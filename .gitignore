@@ -1,0 +1,35 @@
+﻿# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Go binaries & test outputs
+/services/*/bin/
+*.exe
+*.test
+*.out
+coverage.html
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Frontend
+node_modules/
+frontend/dashboard/dist/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
